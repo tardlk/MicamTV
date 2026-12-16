@@ -1,0 +1,15 @@
+/build/
+/go/
+/go2rtc-*/
+/jni/
+*.apk
+*.idsig
+*.aar
+*.jar
+*.zip
+*.jks*
+*.keystore
+session.yaml
+.env*
+.DS_Store
+__pycache__/
